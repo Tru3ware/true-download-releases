@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220" height="220" viewBox="0 0 220 220" role="img" aria-label="True">
+<defs>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f5c542" stop-opacity=".55"/><stop offset="1" stop-color="#f5c542" stop-opacity="0"/></radialGradient>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#f5c542"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="ic"><rect x="46" y="46" width="128" height="128" rx="30"/></clipPath>
+</defs>
+<style>
+  .g{transform-origin:110px 110px;animation:pu 3.2s ease-in-out infinite}
+  @keyframes pu{0%,100%{opacity:.35;transform:scale(.88)}50%{opacity:1;transform:scale(1.06)}}
+  .b{stroke-dasharray:120 500;animation:da 4s linear infinite}
+  @keyframes da{to{stroke-dashoffset:-620}}
+  .f{transform-origin:110px 110px;animation:fl 4s ease-in-out infinite}
+  @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+  .s{animation:sw 3.6s ease-in-out infinite}
+  @keyframes sw{0%,55%{transform:translateX(-170px)}100%{transform:translateX(170px)}}
+  .d{animation:tw 2.8s ease-in-out infinite}
+  @keyframes tw{0%,100%{opacity:.1}50%{opacity:.9}}
+</style>
+<circle class="g" cx="110" cy="110" r="100" fill="url(#glow)"/>
+<circle class="d" cx="30" cy="48" r="2" fill="#fff"/><circle class="d" style="animation-delay:1s" cx="190" cy="70" r="1.6" fill="#fff"/><circle class="d" style="animation-delay:1.8s" cx="178" cy="182" r="2" fill="#fff"/><circle class="d" style="animation-delay:.6s" cx="40" cy="172" r="1.5" fill="#fff"/>
+<g class="f">
+  <rect x="40" y="40" width="140" height="140" rx="36" fill="#0b0b0d" stroke="#2a2a2e" stroke-width="2"/>
+  <rect class="b" x="40" y="40" width="140" height="140" rx="36" fill="none" stroke="url(#bd)" stroke-width="3" stroke-linecap="round"/>
+  <g clip-path="url(#ic)">
+    <image x="46" y="46" width="128" height="128" xlink:href="data:image/png;base64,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"/>
+    <rect class="s" x="20" y="30" width="60" height="160" fill="url(#shine)" transform="skewX(-20)"/>
+  </g>
+</g>
+</svg>

@@ -41,11 +41,20 @@
   <img src="assets/janela-navegador.svg" width="900" alt="O download do navegador vai para o Trueware">
 </p>
 
-| Passo | O que fazer |
-|:---:|---|
-| **1** | No app, clique em **Extensão não detectada** |
-| **2** | Escolha o navegador e ligue o **Modo do desenvolvedor** |
-| **3** | Carregue a pasta indicada: aparece **Navegador conectado** |
+<table>
+  <tr>
+    <td width="90" align="center"><img src="assets/ico-passo1.svg" width="54" alt=""></td>
+    <td><b>Abra o app</b><br>Clique em <b>Extensão não detectada</b>.</td>
+  </tr>
+  <tr>
+    <td width="90" align="center"><img src="assets/ico-passo2.svg" width="54" alt=""></td>
+    <td><b>Escolha o navegador</b><br>Ligue o <b>Modo do desenvolvedor</b>.</td>
+  </tr>
+  <tr>
+    <td width="90" align="center"><img src="assets/ico-passo3.svg" width="54" alt=""></td>
+    <td><b>Carregue a pasta</b><br>Aparece <b>Navegador conectado</b>.</td>
+  </tr>
+</table>
 
 <sub>Chrome · Edge · Brave · Opera · Opera GX</sub>
 
@@ -55,32 +64,80 @@
   <img src="assets/janela-setup.svg" width="900" alt="Instalador Trueware">
 </p>
 
-| Arquivo | Para quem |
-|---|---|
-| [**Trueware-Setup.exe**](../../releases/latest/download/Trueware-Setup.exe) | Recomendado, sem precisar de administrador |
-| [**Instalador simples**](../../releases/latest) | PCs sem o WebView2 |
+<table>
+  <tr>
+    <td width="90" align="center"><img src="assets/ico-setup.svg" width="54" alt=""></td>
+    <td><b><a href="../../releases/latest/download/Trueware-Setup.exe">Trueware-Setup.exe</a></b><br>Recomendado, sem precisar de administrador.</td>
+    <td width="90" align="center"><img src="assets/ico-pacote.svg" width="54" alt=""></td>
+    <td><b><a href="../../releases/latest">Instalador simples</a></b><br>Para PCs sem o WebView2.</td>
+  </tr>
+</table>
 
 > Se o Windows avisar que protegeu o computador: **Mais informações → Executar assim mesmo**.
 
 ## Grátis e Premium
 
-| Recurso | Grátis | Premium |
-|---|:---:|:---:|
-| Downloads, torrents e navegador | ✅ | ✅ |
-| Ranking | ✅ | ✅ |
-| Retomada inteligente e agendamento | | ✅ |
-| Verificação de vírus e Game Mode | | ✅ |
-| Pastas por tipo, limpeza e notas | | ✅ |
-| Dark Glass e perfil exclusivo | | ✅ |
+<table>
+  <tr>
+    <th></th>
+    <th>Recurso</th>
+    <th>Grátis</th>
+    <th>Premium</th>
+  </tr>
+  <tr>
+    <td width="90" align="center"><img src="assets/ico-navegador.svg" width="54" alt=""></td>
+    <td><b>Downloads e torrents</b><br>Direto do navegador, sem limite de tipo.</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+  </tr>
+  <tr>
+    <td width="90" align="center"><img src="assets/ico-ranking.svg" width="54" alt=""></td>
+    <td><b>Ranking</b><br>Veja sua posição e seus badges.</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+  </tr>
+  <tr>
+    <td width="90" align="center"><img src="assets/ico-retomada.svg" width="54" alt=""></td>
+    <td><b>Retomada e agendamento</b><br>Continue depois, ou marque a hora.</td>
+    <td align="center">—</td>
+    <td align="center">✅</td>
+  </tr>
+  <tr>
+    <td width="90" align="center"><img src="assets/ico-virus.svg" width="54" alt=""></td>
+    <td><b>Antivírus e Game Mode</b><br>Arquivo verificado e jogo sem engasgo.</td>
+    <td align="center">—</td>
+    <td align="center">✅</td>
+  </tr>
+  <tr>
+    <td width="90" align="center"><img src="assets/ico-pasta.svg" width="54" alt=""></td>
+    <td><b>Organização</b><br>Pastas por tipo, limpeza e notas.</td>
+    <td align="center">—</td>
+    <td align="center">✅</td>
+  </tr>
+  <tr>
+    <td width="90" align="center"><img src="assets/ico-visual.svg" width="54" alt=""></td>
+    <td><b>Visual exclusivo</b><br>Dark Glass e perfil especial.</td>
+    <td align="center">—</td>
+    <td align="center">✅</td>
+  </tr>
+</table>
 
 <details><summary><b>Perguntas rápidas</b></summary>
 
-| Pergunta | Resposta |
-|---|---|
-| Tinha o True Download? | Atualize pelo app. Conta, licença e configurações continuam. |
-| Como atualiza? | Um clique; o app confere a assinatura digital. |
-| O que guarda sobre mim? | Conta e, se você aceitar, totais do ranking. [Privacidade](PRIVACIDADE.md) |
-| Mac ou Linux? | Só Windows 10 e 11. |
+<table>
+  <tr>
+    <td width="90" align="center"><img src="assets/ico-conta.svg" width="54" alt=""></td>
+    <td><b>Tinha o True Download?</b><br>Atualize pelo app. Conta e licença continuam.</td>
+    <td width="90" align="center"><img src="assets/ico-atualiza.svg" width="54" alt=""></td>
+    <td><b>Como atualiza?</b><br>Um clique, com assinatura digital conferida.</td>
+  </tr>
+  <tr>
+    <td width="90" align="center"><img src="assets/ico-cadeado.svg" width="54" alt=""></td>
+    <td><b>O que guarda sobre mim?</b><br>Conta e, se aceitar, o ranking. <a href="PRIVACIDADE.md">Privacidade</a></td>
+    <td width="90" align="center"><img src="assets/ico-tela.svg" width="54" alt=""></td>
+    <td><b>Mac ou Linux?</b><br>Só Windows 10 e 11.</td>
+  </tr>
+</table>
 
 </details>
 

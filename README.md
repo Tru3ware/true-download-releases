@@ -17,9 +17,9 @@
 <table>
   <tr>
     <td width="90" align="center"><img src="assets/ico-navegador.svg" width="54" alt=""></td>
-    <td><b>Direto do navegador</b><br>Clicou em baixar, foi para o Trueware.</td>
+    <td><b>Direto do navegador</b><br>Clicou em baixar, foi para o Trueware.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
     <td width="90" align="center"><img src="assets/ico-torrent.svg" width="54" alt=""></td>
-    <td><b>Torrent e magnet</b><br>No mesmo lugar dos outros downloads.</td>
+    <td><b>Torrent e magnet</b><br>No mesmo lugar dos outros downloads.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
   </tr>
   <tr>
     <td align="center"><img src="assets/ico-retomada.svg" width="54" alt=""></td>
@@ -44,7 +44,7 @@
 <table>
   <tr>
     <td width="90" align="center"><img src="assets/ico-passo1.svg" width="54" alt=""></td>
-    <td><b>Abra o app</b><br>Clique em <b>Extensão não detectada</b>.</td>
+    <td><b>Abra o app</b><br>Clique em <b>Extensão não detectada</b>.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
   </tr>
   <tr>
     <td width="90" align="center"><img src="assets/ico-passo2.svg" width="54" alt=""></td>
@@ -67,9 +67,9 @@
 <table>
   <tr>
     <td width="90" align="center"><img src="assets/ico-setup.svg" width="54" alt=""></td>
-    <td><b><a href="../../releases/latest/download/Trueware-Setup.exe">Trueware-Setup.exe</a></b><br>Recomendado, sem precisar de administrador.</td>
+    <td><b><a href="../../releases/latest/download/Trueware-Setup.exe">Trueware-Setup.exe</a></b><br>Recomendado, sem precisar de administrador.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
     <td width="90" align="center"><img src="assets/ico-pacote.svg" width="54" alt=""></td>
-    <td><b><a href="../../releases/latest">Instalador simples</a></b><br>Para PCs sem o WebView2.</td>
+    <td><b><a href="../../releases/latest">Instalador simples</a></b><br>Para PCs sem o WebView2.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
   </tr>
 </table>
 
@@ -86,7 +86,7 @@
   </tr>
   <tr>
     <td width="90" align="center"><img src="assets/ico-navegador.svg" width="54" alt=""></td>
-    <td><b>Downloads e torrents</b><br>Direto do navegador, sem limite de tipo.</td>
+    <td><b>Downloads e torrents</b><br>Direto do navegador, sem limite de tipo.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
     <td align="center">✅</td>
     <td align="center">✅</td>
   </tr>
@@ -127,9 +127,9 @@
 <table>
   <tr>
     <td width="90" align="center"><img src="assets/ico-conta.svg" width="54" alt=""></td>
-    <td><b>Tinha o True Download?</b><br>Atualize pelo app. Conta e licença continuam.</td>
+    <td><b>Tinha o True Download?</b><br>Atualize pelo app. Conta e licença continuam.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
     <td width="90" align="center"><img src="assets/ico-atualiza.svg" width="54" alt=""></td>
-    <td><b>Como atualiza?</b><br>Um clique, com assinatura digital conferida.</td>
+    <td><b>Como atualiza?</b><br>Um clique, com assinatura digital conferida.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
   </tr>
   <tr>
     <td width="90" align="center"><img src="assets/ico-cadeado.svg" width="54" alt=""></td>

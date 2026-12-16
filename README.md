@@ -1,21 +1,21 @@
 <p align="center">
-  <a href="../../releases/latest/download/Trueware-Setup.exe"><img src="assets/site/hero.gif" width="900" alt="Trueware Download: tudo o que você baixa, num lugar só"></a>
+  <a href="../../releases/latest/download/Trueware-Setup.exe"><img src="assets/site/hero.webp" width="900" alt="True Download Manager: tudo o que você baixa, num lugar só"></a>
 </p>
 
 <p align="center">
-  <a href="../../releases/latest/download/Trueware-Setup.exe"><img src="assets/site/baixar.png" width="300" alt="Baixar Trueware Download"></a>
+  <a href="../../releases/latest/download/Trueware-Setup.exe"><img src="assets/site/baixar.png" width="300" alt="Baixar True Download Manager"></a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/True-Ltda/true-download-releases/stats/downloads.svg" width="900" alt="Downloads ao vivo">
+  <img src="https://raw.githubusercontent.com/Tru3ware/true-download-releases/stats/downloads.svg" width="900" alt="Downloads ao vivo">
 </p>
 
 <p align="center">
-  <img src="assets/site/intro.png" width="900" alt="Trueware Download: o que você baixa, num lugar só">
+  <img src="assets/site/intro.png" width="900" alt="True Download Manager: o que você baixa, num lugar só">
 </p>
 
 <p align="center">
-  <img src="assets/site/app.gif" width="900" alt="Trueware Download com os temas Black, White, Graphite, Midnight, Sand, Gold e Dark Glass, e a lista de recursos">
+  <img src="assets/site/app.webp" width="900" alt="True Download Manager com os temas Black, White, Graphite, Midnight, Sand, Gold e Dark Glass, e a lista de recursos">
 </p>
 
 <p align="center">

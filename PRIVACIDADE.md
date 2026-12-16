@@ -1,10 +1,10 @@
-# Política de Privacidade do True Download
+# Política de Privacidade do True Download Manager
 
 **Última atualização:** 24 de novembro de 2026
 
-Esta Política explica quais dados pessoais o **True Download** (o "App"), a extensão de navegador do True e os serviços ligados a eles tratam, por quê, com quem são compartilhados e como você exerce os seus direitos. Ela segue a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, "LGPD").
+Esta Política explica quais dados pessoais o **True Download Manager** (o "App"), a extensão de navegador do App e os serviços ligados a eles tratam, por quê, com quem são compartilhados e como você exerce os seus direitos. Ela segue a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, "LGPD").
 
-**Controlador:** a equipe do True, projeto mantido por seus desenvolvedores como pessoas físicas, no Brasil. Ainda não há empresa constituída; quando houver, esta Política será atualizada com os dados dela.
+**Controlador:** a equipe da Trueware, projeto mantido por seus desenvolvedores como pessoas físicas, no Brasil. Ainda não há empresa constituída; quando houver, esta Política será atualizada com os dados dela.
 **Canal de privacidade:** dentro do App, em Configurações > Suporte (Enviar feedback), escolhendo "Outro" e começando a mensagem com "Privacidade". O pedido fica ligado à sua conta, então não precisamos de outros dados para confirmar que é você.
 
 ## 1. Resumo
@@ -16,7 +16,7 @@ Esta Política explica quais dados pessoais o **True Download** (o "App"), a ext
 
 ## 2. Dados tratados
 
-### 2.1 No seu computador (não são enviados à True)
+### 2.1 No seu computador (não são enviados à Trueware)
 
 | Dado | Para quê |
 |---|---|
@@ -29,7 +29,7 @@ Esses dados ficam em `%APPDATA%\True` e são apagados se você desinstalar o App
 
 ### 2.2 Extensão do navegador
 
-A extensão tem acesso às páginas e aos cookies dos sites **apenas** para entregar ao App os downloads que você inicia: o endereço do arquivo, a página de origem, os cookies daquele site e, quando a página monta o arquivo ela mesma (links `blob:`/`data:`), o próprio arquivo. Tudo isso vai para o App no seu PC (endereço local `127.0.0.1`). **Nada é enviado aos servidores da True** e não guardamos o seu histórico de navegação.
+A extensão tem acesso às páginas e aos cookies dos sites **apenas** para entregar ao App os downloads que você inicia: o endereço do arquivo, a página de origem, os cookies daquele site e, quando a página monta o arquivo ela mesma (links `blob:`/`data:`), o próprio arquivo. Tudo isso vai para o App no seu PC (endereço local `127.0.0.1`). **Nada é enviado aos servidores da Trueware** e não guardamos o seu histórico de navegação.
 
 ### 2.3 Nos nossos servidores
 

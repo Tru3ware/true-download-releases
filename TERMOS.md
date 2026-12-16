@@ -1,14 +1,14 @@
-# Termos de Uso do True Download
+# Termos de Uso do True Download Manager
 
 **Última atualização:** 24 de novembro de 2026
 
-Estes Termos regem o uso do **True Download** (o "App"), da extensão de navegador do True e dos serviços ligados a eles (conta, licença Premium e ranking), oferecidos pela equipe do True ("True", "nós"). O True ainda é mantido por seus desenvolvedores como pessoas físicas, no Brasil; quando a empresa for constituída, estes Termos serão atualizados com os dados dela.
+Estes Termos regem o uso do **True Download Manager** (o "App"), da extensão de navegador do App e dos serviços ligados a eles (conta, licença Premium e ranking), oferecidos pela equipe da Trueware ("Trueware", "nós"). A Trueware ainda é mantida por seus desenvolvedores como pessoas físicas, no Brasil; quando a empresa for constituída, estes Termos serão atualizados com os dados dela.
 
 Ao instalar ou usar o App, você concorda com estes Termos e com a [Política de Privacidade](PRIVACIDADE.md). Se não concordar, não use o App.
 
-## 1. O que é o True Download
+## 1. O que é o True Download Manager
 
-O True Download é um gerenciador de downloads para Windows. Ele baixa arquivos da internet (HTTP, HTTPS e torrent) e, com a extensão instalada, recebe os downloads iniciados no seu navegador. O App tem uma versão gratuita e recursos pagos (Premium).
+O True Download Manager é um gerenciador de downloads para Windows. Ele baixa arquivos da internet (HTTP, HTTPS e torrent) e, com a extensão instalada, recebe os downloads iniciados no seu navegador. O App tem uma versão gratuita e recursos pagos (Premium).
 
 ## 2. Quem pode usar
 
@@ -24,7 +24,7 @@ Você precisa ter pelo menos 18 anos, ou ter autorização dos pais ou responsá
 
 - Concedemos a você uma licença pessoal, gratuita (versão gratuita) ou paga (Premium), não exclusiva e intransferível para instalar e usar o App.
 - Você não pode vender, alugar ou redistribuir o App, nem tentar contornar a verificação da licença, as assinaturas digitais de atualização ou as proteções do ranking.
-- O App, a marca True, o símbolo 真 e o design pertencem aos criadores do True.
+- O App, as marcas Trueware e True, o símbolo 真 e o design pertencem aos criadores da Trueware.
 
 ## 5. Premium
 
@@ -32,7 +32,7 @@ Você precisa ter pelo menos 18 anos, ou ter autorização dos pais ou responsá
 - **Pagamento** pelo Mercado Pago. Não recebemos nem guardamos os dados do seu cartão.
 - **Sem renovação automática:** cada compra vale pelo período comprado. Ao "Renovar licença", o novo período é somado ao que ainda resta.
 - **Ativação:** a chave chega por e-mail e funciona em **1 PC por vez**. Ao ativar em outro PC, o anterior é desconectado.
-- **Vitalício:** vale enquanto o True Download existir e for mantido pela equipe do True.
+- **Vitalício:** vale enquanto o True Download Manager existir e for mantido pela equipe da Trueware.
 - **Direito de arrependimento:** por ser uma compra pela internet, você pode desistir em até **7 dias** após a compra e receber o valor de volta (art. 49 do Código de Defesa do Consumidor). Peça pelo canal de contato abaixo; a licença é revogada no reembolso.
 
 ## 6. Uso permitido
@@ -42,9 +42,9 @@ Você se compromete a **não** usar o App para:
 - baixar ou compartilhar conteúdo protegido por direitos autorais sem autorização, conteúdo ilegal ou que viole direitos de terceiros;
 - atacar, sobrecarregar ou burlar a proteção de sites e servidores;
 - distribuir malware ou enganar outras pessoas;
-- publicar no ranking nomes, fotos, banners ou textos ofensivos, discriminatórios, de terceiros sem permissão ou que imitem a True.
+- publicar no ranking nomes, fotos, banners ou textos ofensivos, discriminatórios, de terceiros sem permissão ou que imitem a Trueware.
 
-**Você é o único responsável pelo que baixa.** O True só transfere os arquivos que você ou o seu navegador pedem; não escolhemos, hospedamos nem verificamos o conteúdo baixado.
+**Você é o único responsável pelo que baixa.** O App só transfere os arquivos que você ou o seu navegador pedem; não escolhemos, hospedamos nem verificamos o conteúdo baixado.
 
 ## 7. Extensão do navegador
 
@@ -56,7 +56,7 @@ O ranking é público para os usuários com conta. Nele aparecem o nome que voc�
 
 ## 9. Atualizações
 
-O App procura atualizações automaticamente e só instala versões com assinatura digital da True. Algumas funções podem exigir a versão mais recente.
+O App procura atualizações automaticamente e só instala versões com assinatura digital da Trueware. Algumas funções podem exigir a versão mais recente.
 
 ## 10. Verificação de vírus
 
@@ -82,4 +82,4 @@ Estes Termos seguem as leis do Brasil. Fica eleito o foro do domicílio do consu
 
 ## 15. Contato
 
-Dentro do App: Configurações > Suporte (Enviar feedback). Fora dele: https://github.com/True-Ltda/true-download-releases/issues (não publique dados pessoais nas issues, que são públicas).
+Dentro do App: Configurações > Suporte (Enviar feedback). Fora dele: https://github.com/Tru3ware/true-download-releases/issues (não publique dados pessoais nas issues, que são públicas).

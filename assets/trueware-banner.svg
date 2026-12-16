@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Trueware Download">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1b1b"/>
+      <stop offset=".6" stop-color="#000"/>
+    </linearGradient>
+    <clipPath id="box"><rect width="1200" height="360" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#box)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <path d="M-20 380 L-20 300 L400 164 L400 380 Z" fill="#ef4444" opacity=".85"/>
+    <g transform="translate(95 55) scale(2.4)" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round">
+      <path d="M50 10V34M30 22H70M32 34H68M32 34V64M68 34V64M32 64H68M32 44H68M32 54H68M22 72H78M42 72L26 92M58 72L74 92"/>
+    </g>
+    <g font-family="'Segoe UI', system-ui, Arial, sans-serif">
+      <text x="460" y="128" fill="#ef4444" font-size="18" font-weight="600" letter-spacing="6">BAIXE DE VERDADE</text>
+      <text x="456" y="202" fill="#fff" font-size="68" font-weight="700" letter-spacing="10">TRUEWARE</text>
+      <text x="460" y="252" fill="#fff" font-size="38" font-weight="300" letter-spacing="14">DOWNLOAD</text>
+      <text x="460" y="300" fill="#9a9a9a" font-size="19">Rápido, com torrents e retomada inteligente. Para Windows.</text>
+    </g>
+    <rect y="356" width="1200" height="4" fill="#ef4444"/>
+  </g>
+</svg>

@@ -1,147 +1,72 @@
 <p align="center">
-  <img src="assets/hero.svg" width="900" alt="Trueware Download: baixe de verdade">
+  <a href="../../releases/latest/download/Trueware-Setup.exe"><img src="assets/site/hero.gif" width="900" alt="Trueware Download: tudo o que você baixa, num lugar só"></a>
 </p>
 
 <p align="center">
-  <a href="../../releases/latest/download/Trueware-Setup.exe"><img alt="Baixar para Windows" src="https://img.shields.io/badge/%E2%AC%87%20BAIXAR%20AGORA-Windows%2010%20e%2011-ef4444?style=for-the-badge&labelColor=000"></a>
+  <a href="../../releases/latest/download/Trueware-Setup.exe"><img src="assets/site/baixar.png" width="268" alt="Baixar Trueware Download"></a>
+</p>
+
+<p align="center">
+  <sub>Windows 10 e 11 · Grátis para usar · Sem administrador · <a href="../../releases">Novidades</a> · <a href="https://true-ltda.github.io/">Site</a></sub>
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/True-Ltda/true-download-releases/stats/downloads.svg" width="900" alt="Número de instaladores baixados">
 </p>
 
-<p align="center">
-  <img src="assets/janela-downloads.svg" width="900" alt="Downloads em andamento">
-</p>
-
-<table>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-navegador.svg" width="54" alt=""></td>
-    <td><b>Direto do navegador</b><br>Clicou em baixar, foi para o Trueware.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
-    <td width="90" align="center"><img src="assets/ico-torrent.svg" width="54" alt=""></td>
-    <td><b>Torrent e magnet</b><br>No mesmo lugar dos outros downloads.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/ico-retomada.svg" width="54" alt=""></td>
-    <td><b>Retomada</b><br>Caiu a internet? Continua de onde parou.</td>
-    <td align="center"><img src="assets/ico-virus.svg" width="54" alt=""></td>
-    <td><b>Antivírus</b><br>Cada arquivo é verificado ao terminar.</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/ico-jogo.svg" width="54" alt=""></td>
-    <td><b>Game Mode</b><br>Segura a banda enquanto você joga.</td>
-    <td align="center"><img src="assets/ico-relogio.svg" width="54" alt=""></td>
-    <td><b>Agendamento</b><br>Baixa na hora que você escolher.</td>
-  </tr>
-</table>
-
-## Do navegador para o app
+<br>
 
 <p align="center">
-  <img src="assets/janela-navegador.svg" width="900" alt="O download do navegador vai para o Trueware">
+  <img src="assets/site/intro.png" width="900" alt="Trueware Download: o que você baixa, num lugar só">
 </p>
-
-<table>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-passo1.svg" width="54" alt=""></td>
-    <td><b>Abra o app</b><br>Clique em <b>Extensão não detectada</b>.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-passo2.svg" width="54" alt=""></td>
-    <td><b>Escolha o navegador</b><br>Ligue o <b>Modo do desenvolvedor</b>.</td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-passo3.svg" width="54" alt=""></td>
-    <td><b>Carregue a pasta</b><br>Aparece <b>Navegador conectado</b>.</td>
-  </tr>
-</table>
-
-<sub>Chrome · Edge · Brave · Opera · Opera GX</sub>
-
-## Instalação em um clique
 
 <p align="center">
-  <img src="assets/janela-setup.svg" width="900" alt="Instalador Trueware">
+  <img src="assets/site/app.gif" width="900" alt="Trueware Download com os temas Black, White, Graphite, Midnight, Sand, Gold e Dark Glass, e a lista de recursos">
 </p>
 
-<table>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-setup.svg" width="54" alt=""></td>
-    <td><b><a href="../../releases/latest/download/Trueware-Setup.exe">Trueware-Setup.exe</a></b><br>Recomendado, sem precisar de administrador.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
-    <td width="90" align="center"><img src="assets/ico-pacote.svg" width="54" alt=""></td>
-    <td><b><a href="../../releases/latest">Instalador simples</a></b><br>Para PCs sem o WebView2.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
-  </tr>
-</table>
+<br>
 
-> Se o Windows avisar que protegeu o computador: **Mais informações → Executar assim mesmo**.
+<p align="center">
+  <img src="assets/site/premium.png" width="900" alt="Premium: pague só pelo app que você usa">
+</p>
 
-## Grátis e Premium
+<p align="center">
+  <img src="assets/site/instalar.png" width="900" alt="O Windows vai avisar. Veja como passar.">
+</p>
 
-<table>
-  <tr>
-    <th></th>
-    <th>Recurso</th>
-    <th>Grátis</th>
-    <th>Premium</th>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-navegador.svg" width="54" alt=""></td>
-    <td><b>Downloads e torrents</b><br>Direto do navegador, sem limite de tipo.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-ranking.svg" width="54" alt=""></td>
-    <td><b>Ranking</b><br>Veja sua posição e seus badges.</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-retomada.svg" width="54" alt=""></td>
-    <td><b>Retomada e agendamento</b><br>Continue depois, ou marque a hora.</td>
-    <td align="center">—</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-virus.svg" width="54" alt=""></td>
-    <td><b>Antivírus e Game Mode</b><br>Arquivo verificado e jogo sem engasgo.</td>
-    <td align="center">—</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-pasta.svg" width="54" alt=""></td>
-    <td><b>Organização</b><br>Pastas por tipo, limpeza e notas.</td>
-    <td align="center">—</td>
-    <td align="center">✅</td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-visual.svg" width="54" alt=""></td>
-    <td><b>Visual exclusivo</b><br>Dark Glass e perfil especial.</td>
-    <td align="center">—</td>
-    <td align="center">✅</td>
-  </tr>
-</table>
+<br>
 
-<details><summary><b>Perguntas rápidas</b></summary>
+<details><summary><b>É de graça?</b></summary>
 
-<table>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-conta.svg" width="54" alt=""></td>
-    <td><b>Tinha o True Download?</b><br>Atualize pelo app. Conta e licença continuam.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
-    <td width="90" align="center"><img src="assets/ico-atualiza.svg" width="54" alt=""></td>
-    <td><b>Como atualiza?</b><br>Um clique, com assinatura digital conferida.<br><img src="assets/esp.svg" width="900" height="1" alt=""></td>
-  </tr>
-  <tr>
-    <td width="90" align="center"><img src="assets/ico-cadeado.svg" width="54" alt=""></td>
-    <td><b>O que guarda sobre mim?</b><br>Conta e, se aceitar, o ranking. <a href="PRIVACIDADE.md">Privacidade</a></td>
-    <td width="90" align="center"><img src="assets/ico-tela.svg" width="54" alt=""></td>
-    <td><b>Mac ou Linux?</b><br>Só Windows 10 e 11.</td>
-  </tr>
-</table>
-
+Sim. Os recursos principais são grátis. O Premium libera os extras e é ativado dentro do app.
 </details>
 
-## Criadores
+<details><summary><b>Como os downloads do navegador chegam ao app?</b></summary>
+
+Pela extensão para Chrome, Edge, Brave, Opera e Opera GX. O app mostra o passo a passo. Sem ela, arraste o link para a janela ou só copie o link.
+</details>
+
+<details><summary><b>O Premium do Trueware Download vale no Optimizer?</b></summary>
+
+Não. Cada app tem o seu Premium, e cada chave vale para 1 PC.
+</details>
+
+<details><summary><b>Como a chave chega?</b></summary>
+
+Por e-mail, depois que o pagamento é confirmado. Você cola a chave na sua conta, dentro do app.
+</details>
+
+<details><summary><b>O que o Trueware guarda sobre mim?</b></summary>
+
+Só a sua conta (para o Premium) e, se você aceitar, seus totais no ranking. A detecção de link copiado acontece no seu PC. Veja a <a href="PRIVACIDADE.md">Política de Privacidade</a>.
+</details>
+
+<details><summary><b>Funciona no Mac ou no Linux?</b></summary>
+
+Ainda não. É para Windows 10 e 11.
+</details>
+
+<br>
 
 <p align="center">
   <a href="https://github.com/yanghyperx"><img src="assets/criador-yang.svg" width="340" alt="Yang, Engenharia"></a>
@@ -150,6 +75,9 @@
 </p>
 
 <p align="center">
-  <a href="../../releases">Novidades</a> · <a href="../../issues">Reportar um problema</a> · <a href="TERMOS.md">Termos</a> · <a href="PRIVACIDADE.md">Privacidade</a><br>
-  <sub>As janelas são ilustrações animadas com dados de exemplo. © Trueware</sub>
+  <img src="assets/site/marca.png" width="900" alt="Trueware">
+</p>
+
+<p align="center">
+  <sub><a href="../../releases">Novidades</a> · <a href="../../issues">Reportar um problema</a> · <a href="TERMOS.md">Termos</a> · <a href="PRIVACIDADE.md">Privacidade</a><br>Imagens ilustrativas, com dados de exemplo. © Trueware</sub>
 </p>
